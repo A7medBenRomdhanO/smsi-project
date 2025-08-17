@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/smsi-project/static/css/main.ad4bbdcc.css",
+    "main.js": "/smsi-project/static/js/main.c59cf1cc.js",
+    "static/js/453.3942edcf.chunk.js": "/smsi-project/static/js/453.3942edcf.chunk.js",
+    "index.html": "/smsi-project/index.html",
+    "main.ad4bbdcc.css.map": "/smsi-project/static/css/main.ad4bbdcc.css.map",
+    "main.c59cf1cc.js.map": "/smsi-project/static/js/main.c59cf1cc.js.map",
+    "453.3942edcf.chunk.js.map": "/smsi-project/static/js/453.3942edcf.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ad4bbdcc.css",
+    "static/js/main.c59cf1cc.js"
+  ]
+}
